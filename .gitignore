@@ -1,0 +1,20 @@
+# Byte-compiled files
+*.pyc
+*.pyo
+*.pyd
+
+# Cython debug symbols
+cython_debug/
+
+# Virtual environment
+venv/
+env/
+prodenv/
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# System-specific files
+.DS_Store
+Thumbs.db
